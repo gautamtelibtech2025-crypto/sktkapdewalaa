@@ -1,0 +1,14 @@
+{
+  "name": "skt-kapdewala",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SKT KAPDEWALA Enterprise Fashion Platform",
+  "scripts": {
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:backend": "cd backend && npm run start:dev",
+    "dev:admin": "cd admin-dashboard && npm run dev",
+    "build:frontend": "cd frontend && npm run build",
+    "build:backend": "cd backend && npm run build",
+    "build:admin": "cd admin-dashboard && npm run build"
+  }
+}

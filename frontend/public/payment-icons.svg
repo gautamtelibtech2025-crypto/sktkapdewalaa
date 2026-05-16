@@ -1,0 +1,10 @@
+<svg width="180" height="20" viewBox="0 0 180 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="1" y="1" width="38" height="18" rx="2" stroke="#B8A898" opacity="0.55"/>
+  <rect x="45" y="1" width="38" height="18" rx="2" stroke="#B8A898" opacity="0.55"/>
+  <rect x="89" y="1" width="38" height="18" rx="2" stroke="#B8A898" opacity="0.55"/>
+  <rect x="133" y="1" width="46" height="18" rx="2" stroke="#B8A898" opacity="0.55"/>
+  <text x="20" y="13" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#B8A898">VISA</text>
+  <text x="64" y="13" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#B8A898">MC</text>
+  <text x="108" y="13" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#B8A898">UPI</text>
+  <text x="156" y="13" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#B8A898">RUPAY</text>
+</svg>

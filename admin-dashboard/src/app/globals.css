@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --sidebar-width: 260px;
+    --header-height: 64px;
+    --primary: #1A1A1A;
+    --accent: #E6AC00;
+    --danger: #EF4444;
+    --success: #22C55E;
+    --warning: #F59E0B;
+  }
+
+  * { box-sizing: border-box; }
+
+  ::-webkit-scrollbar { width: 4px; height: 4px; }
+  ::-webkit-scrollbar-track { background: #F9FAFB; }
+  ::-webkit-scrollbar-thumb { background: #D1D5DB; border-radius: 2px; }
+  ::-webkit-scrollbar-thumb:hover { background: #9CA3AF; }
+
+  html { scroll-behavior: smooth; }
+}
+
+@layer components {
+  .admin-btn-primary {
+    @apply inline-flex items-center gap-2 px-4 py-2.5 bg-gray-900 text-white 
+           font-medium text-sm rounded-sm hover:bg-gray-700 transition-colors 
+           disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .admin-btn-secondary {
+    @apply inline-flex items-center gap-2 px-4 py-2.5 border border-gray-200
+           text-gray-700 font-medium text-sm rounded-sm hover:bg-gray-50 
+           transition-colors disabled:opacity-50;
+  }
+
+  .admin-btn-danger {
+    @apply inline-flex items-center gap-2 px-4 py-2.5 bg-red-600 text-white 
+           font-medium text-sm rounded-sm hover:bg-red-700 transition-colors;
+  }
+
+  .admin-card {
+    @apply bg-white border border-gray-100 rounded-sm shadow-sm;
+  }
+
+  .admin-input {
+    @apply w-full px-3 py-2.5 bg-white border border-gray-200 text-sm text-gray-900
+           placeholder:text-gray-400 rounded-sm focus:outline-none focus:ring-1 
+           focus:ring-gray-900 focus:border-gray-900 transition-colors;
+  }
+
+  .admin-label {
+    @apply block text-xs font-medium text-gray-600 mb-1.5 uppercase tracking-wide;
+  }
+
+  .admin-badge {
+    @apply inline-flex items-center px-2 py-0.5 text-xs font-medium rounded-full;
+  }
+
+  .stat-card {
+    @apply admin-card p-5 flex flex-col gap-3;
+  }
+
+  .nav-item {
+    @apply flex items-center gap-3 px-3 py-2.5 text-sm font-medium text-gray-600
+           hover:bg-gray-50 hover:text-gray-900 rounded-sm transition-all;
+  }
+
+  .nav-item.active {
+    @apply bg-gray-900 text-white hover:bg-gray-800 hover:text-white;
+  }
+}
